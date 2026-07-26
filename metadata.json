@@ -1,0 +1,6 @@
+{
+  "name": "Engineering Portfolio",
+  "description": "A premium portfolio website for an Electronics & Telecommunication Engineering student specializing in VLSI, FPGA, AI, and Software Engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
