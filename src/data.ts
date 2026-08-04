@@ -1,4 +1,4 @@
-import { Project, SkillCategory, EducationItem, ExperienceItem, Certification, Achievement } from './types';
+import { Project, SkillCategory, EducationItem, ExperienceItem, Certification, Achievement, GalleryItem } from './types';
 
 const profilePicUrl = "/images/IMG_2116.JPG";
 const aqiMeterImg = "/images/aqi-meter.jpeg";
@@ -18,7 +18,7 @@ export const personalInfo = {
   location: "Durgapur,WB, India",
   profilePictureUrl: profilePicUrl,
 
-  resumeUrl: "#", // Handled as custom action/trigger
+  resumeUrl: "/resume/Monoj_Dandapat_Resume.pdf",
   summary: "A passionate and driven engineering student with a strong interest in developing innovative solutions to real-world problems. Thrives at the intersection of technology, creativity, and entrepreneurship, with a growing focus on VLSI design, software development, electronics, and system design. Committed to learning by doing, consistency, and thinking beyond conventional boundaries.",
   aboutParagraphs: [
     "I am a passionate and driven engineering student with a strong interest in developing innovative solutions to real-world problems. I thrive at the intersection of technology, creativity, and entrepreneurship, where ideas can be transformed into impactful products.",
@@ -192,7 +192,7 @@ When gas concentrations or dust levels exceed predefined safety thresholds, the 
 export const educationData: EducationItem[] = [
   {
     id: "btech-ece",
-    degree: "Bachelor of Technology - BTech, Electrical, Electronics and Communications Engineering",
+    degree: "Bachelor of Technology in Electronics and Communications Engineering",
     institution: "Dr. B.C. Roy Engineering College, Durgapur",
     period: "01/2024 - 12/2028 (Ongoing)",
     grade: "Ongoing",
@@ -333,5 +333,64 @@ export const achievementsData: Achievement[] = [
     date: "2025",
     description: "Actively participated and excelled in college sports events, demonstrating athletic prowess, robust team coordination, and healthy competitive spirit.",
     rank: "Participant & Achiever"
+  }
+];
+
+export const galleryData: GalleryItem[] = [
+  {
+    id: "gal-ide-1",
+    title: "IDE Bootcamp 2026 - Inaugural Session",
+    imageUrl: "/images/ide1.jpeg",
+    caption: "Opening ceremony of the IDE Bootcamp 2026 organized by Ministry of Education & AICTE.",
+    category: "IDE Bootcamp 2026",
+    dateAdded: "2026-07-26"
+  },
+  {
+    id: "gal-ide-2",
+    title: "IDE Bootcamp 2026 - Workshop in Progress",
+    imageUrl: "/images/ide2.jpeg",
+    caption: "Hands-on workshop session during the IDE Bootcamp 2026 with active participant engagement.",
+    category: "IDE Bootcamp 2026",
+    dateAdded: "2026-07-26"
+  },
+  {
+    id: "gal-ide-3",
+    title: "IDE Bootcamp 2026 - Team Collaboration",
+    imageUrl: "/images/ide3.jpeg",
+    caption: "Students collaborating on innovative project ideas during the IDE Bootcamp 2026.",
+    category: "IDE Bootcamp 2026",
+    dateAdded: "2026-07-26"
+  },
+  {
+    id: "gal-ide-4",
+    title: "IDE Bootcamp 2026 - Technical Session",
+    imageUrl: "/images/ide4.jpeg",
+    caption: "Expert-led technical session on innovation and entrepreneurship at IDE Bootcamp 2026.",
+    category: "IDE Bootcamp 2026",
+    dateAdded: "2026-07-26"
+  },
+  {
+    id: "gal-ide-5",
+    title: "IDE Bootcamp 2026 - Group Discussion",
+    imageUrl: "/images/ide5.jpeg",
+    caption: "Group discussion and brainstorming session among IDE Bootcamp 2026 participants.",
+    category: "IDE Bootcamp 2026",
+    dateAdded: "2026-07-26"
+  },
+  {
+    id: "gal-ide-6",
+    title: "IDE Bootcamp 2026 - Project Showcase",
+    imageUrl: "/images/ide6.jpeg",
+    caption: "Project showcase and evaluation during the IDE Bootcamp 2026 capstone event.",
+    category: "IDE Bootcamp 2026",
+    dateAdded: "2026-07-26"
+  },
+  {
+    id: "gal-ide-7",
+    title: "IDE Bootcamp 2026 - Certificate Ceremony",
+    imageUrl: "/images/ide7.jpeg",
+    caption: "Certificate distribution ceremony marking the successful completion of IDE Bootcamp 2026.",
+    category: "IDE Bootcamp 2026",
+    dateAdded: "2026-07-26"
   }
 ];

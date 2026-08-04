@@ -1,5 +1,5 @@
 import { PortfolioData, PersonalInfo, SkillCategory, Project, EducationItem, ExperienceItem, Certification, Achievement, GalleryItem, ContactMessage, SiteSettings, ActivityLogItem } from '../types';
-import { personalInfo as defaultInfo, skillsData as defaultSkills, projectsData as defaultProjects, educationData as defaultEdu, experienceData as defaultExp, certificationsData as defaultCerts, achievementsData as defaultAch } from '../data';
+import { personalInfo as defaultInfo, skillsData as defaultSkills, projectsData as defaultProjects, educationData as defaultEdu, experienceData as defaultExp, certificationsData as defaultCerts, achievementsData as defaultAch, galleryData as defaultGallery } from '../data';
 
 const monojEngineerPhoto = "/images/IMG_2116.JPG";
 const collegeEceLabPhoto = "/images/college-ece-lab.svg";
@@ -23,71 +23,7 @@ export const initialDefaultData: PortfolioData = {
   experienceData: defaultExp,
   certificationsData: defaultCerts,
   achievementsData: defaultAch,
-  galleryData: [{
-      id: "gal-ide-1",
-      title: "IDE Bootcamp 2026 - Inaugural Session",
-      imageUrl: "/images/ide1.jpeg",
-      caption: "Opening ceremony of the IDE Bootcamp 2026 organized by Ministry of Education & AICTE.",
-      category: "IDE Bootcamp 2026",
-      dateAdded: "2026-07-26"
-    },
-    {
-      id: "gal-ide-2",
-      title: "IDE Bootcamp 2026 - Workshop in Progress",
-      imageUrl: "/images/ide2.jpeg",
-      caption: "Hands-on workshop session during the IDE Bootcamp 2026 with active participant engagement.",
-      category: "IDE Bootcamp 2026",
-      dateAdded: "2026-07-26"
-    },
-    {
-      id: "gal-ide-3",
-      title: "IDE Bootcamp 2026 - Team Collaboration",
-      imageUrl: "/images/ide3.jpeg",
-      caption: "Students collaborating on innovative project ideas during the IDE Bootcamp 2026.",
-      category: "IDE Bootcamp 2026",
-      dateAdded: "2026-07-26"
-    },
-    {
-      id: "gal-ide-4",
-      title: "IDE Bootcamp 2026 - Technical Session",
-      imageUrl: "/images/ide4.jpeg",
-      caption: "Expert-led technical session on innovation and entrepreneurship at IDE Bootcamp 2026.",
-      category: "IDE Bootcamp 2026",
-      dateAdded: "2026-07-26"
-    },
-    {
-      id: "gal-ide-5",
-      title: "IDE Bootcamp 2026 - Group Discussion",
-      imageUrl: "/images/ide5.jpeg",
-      caption: "Group discussion and brainstorming session among IDE Bootcamp 2026 participants.",
-      category: "IDE Bootcamp 2026",
-      dateAdded: "2026-07-26"
-    },
-    {
-      id: "gal-ide-6",
-      title: "IDE Bootcamp 2026 - Project Showcase",
-      imageUrl: "/images/ide6.jpeg",
-      caption: "Project showcase and evaluation during the IDE Bootcamp 2026 capstone event.",
-      category: "IDE Bootcamp 2026",
-      dateAdded: "2026-07-26"
-    },
-    {
-      id: "gal-ide-7",
-      title: "IDE Bootcamp 2026 - Certificate Ceremony",
-      imageUrl: "/images/ide7.jpeg",
-      caption: "Certificate distribution ceremony marking the successful completion of IDE Bootcamp 2026.",
-      category: "IDE Bootcamp 2026",
-      dateAdded: "2026-07-26"
-    },
-    {
-      id: "gal-ide-8",
-      title: "IDE Bootcamp 2026 - Capstone Presentation",
-      imageUrl: "/images/ide8.jpeg",
-      caption: "Presenting final project innovations and prototypes on the concluding day of IDE Bootcamp 2026.",
-      category: "IDE Bootcamp 2026",
-      dateAdded: "2026-07-26"
-    }
-  ],
+  galleryData: defaultGallery,
   messagesData: [],
   siteSettings: {
     primaryColor: "#06b6d4",

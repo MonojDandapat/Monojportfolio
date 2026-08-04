@@ -130,10 +130,10 @@ export default function Contact({ isDarkMode }: ContactProps) {
               }`}>
                 Let's discuss collaborations.
               </h3>
-              <p className={`font-sans text-sm sm:text-base leading-relaxed ${
+<p className={`font-sans text-sm sm:text-base leading-relaxed ${
                 isDarkMode ? 'text-zinc-400' : 'text-zinc-600'
               }`}>
-                Whether you're looking for a dedicated intern for hardware verification, an FPGA enthusiast to build telemetry interfaces, or an AI developer to deploy models to custom edge computing rigs — feel free to drop a line!
+                Whether you're looking for a passionate engineer, a technical collaborator, or someone ready to take on new challenges — I'm always open to connecting, learning, and exploring opportunities to create something impactful together.
               </p>
             </div>
 
