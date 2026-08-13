@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion } from 'motion/react';
 import {
   Camera, Folder, ChevronLeft, X, Maximize2,
   Sparkles, Download, ChevronRight, Image as ImageIcon
@@ -13,7 +13,7 @@ interface GalleryProps {
 
 export default function Gallery({ isDarkMode }: GalleryProps) {
   const [items, setItems] = useState<GalleryItem[]>(getPortfolioData().galleryData || []);
-  const [albumOpen, setAlbumOpen] = useState(false);
+  const [openAlbum, setOpenAlbum] = useState<string | null>(null);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   useEffect(() => {
@@ -23,15 +23,17 @@ export default function Gallery({ isDarkMode }: GalleryProps) {
     return () => unsubscribe();
   }, []);
 
-  // All IDE Bootcamp items for when album is open
-  const albumItems = items.filter(
-    (item) => item.category?.toLowerCase() === 'ide bootcamp 2026'
-  );
-
-  // Cover image is first image, fallback to a placeholder
-  const coverImage = albumItems.length > 0 ? albumItems[0].imageUrl : null;
-
-  // Lightbox active item
+  const albums = [
+    {
+      name: 'IDE Bootcamp 2026',
+      description: 'Photos from the IDE Bootcamp 2026 organized by Ministry of Education & AICTE.'
+    },
+    {
+      name: 'IC Center, Jadavpur University',
+      description: 'Moments from IC fabrication and microelectronics training at Jadavpur University.'
+    }
+  ];
+  const albumItems = items.filter((item) => item.category === openAlbum);
   const activeLightboxItem = lightboxIndex !== null ? albumItems[lightboxIndex] : null;
 
   return (
@@ -50,71 +52,47 @@ export default function Gallery({ isDarkMode }: GalleryProps) {
             Photo & Activity Gallery
           </h2>
           <p className={`mt-2 text-sm max-w-xl ${isDarkMode ? 'text-zinc-400' : 'text-zinc-600'}`}>
-            Photos from the IDE Bootcamp 2026 organized by Ministry of Education & AICTE.
+            A collection of workshops, visits, and hands-on learning experiences.
           </p>
         </div>
 
-        {/* Album View (Default) */}
-        {!albumOpen && (
-          <div className="max-w-sm mx-auto sm:mx-0">
-            <motion.div
-              layout
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              onClick={() => setAlbumOpen(true)}
-              className={`group relative rounded-2xl overflow-hidden border cursor-pointer transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl ${
-                isDarkMode
-                  ? 'bg-zinc-900/80 border-zinc-800/80 hover:border-cyan-500/50 hover:shadow-cyan-950/30'
-                  : 'bg-white border-zinc-200 hover:border-cyan-400 hover:shadow-xl'
-              }`}
-            >
-              {/* Cover Image */}
-              <div className="relative aspect-[16/10] bg-zinc-950 overflow-hidden">
-                {coverImage ? (
-                  <img
-                    src={coverImage}
-                    alt="IDE Bootcamp 2026"
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    loading="lazy"
-                    referrerPolicy="no-referrer"
-                    onError={(e) => {
-                      e.currentTarget.style.display = 'none';
-                    }}
-                  />
-                ) : (
-                  <div className="w-full h-full bg-zinc-900 flex items-center justify-center">
-                    <Sparkles className="h-12 w-12 text-cyan-400 opacity-60" />
-                  </div>
-                )}
-                {/* Gradient Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/90 via-zinc-950/30 to-transparent" />
-
-                {/* Album Icon + Count */}
-                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
-                  <div className="flex items-center gap-2">
-                    <div className="p-2 rounded-xl bg-cyan-500/20 border border-cyan-400/30 backdrop-blur-md">
-                      <Folder className="h-5 w-5 text-cyan-300" />
-                    </div>
-                    <div>
-                      <h3 className="text-base font-bold text-white drop-shadow-lg">
-                        IDE Bootcamp 2026
-                      </h3>
-                      <span className="text-[11px] font-mono text-cyan-200/80">
-                        {albumItems.length} photos
-                      </span>
+        {!openAlbum && (
+          <div className="grid max-w-3xl grid-cols-1 gap-5 sm:grid-cols-2">
+            {albums.map((album, index) => {
+              const albumPhotos = items.filter((item) => item.category === album.name);
+              const coverImage = albumPhotos[0]?.imageUrl;
+              return (
+                <motion.button
+                  key={album.name}
+                  type="button"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: index * 0.08 }}
+                  onClick={() => setOpenAlbum(album.name)}
+                  className={`group relative overflow-hidden rounded-lg border text-left cursor-pointer transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl ${
+                    isDarkMode
+                      ? 'bg-zinc-900/80 border-zinc-800/80 hover:border-cyan-500/50 hover:shadow-cyan-950/30'
+                      : 'bg-white border-zinc-200 hover:border-cyan-400 hover:shadow-xl'
+                  }`}
+                >
+                  <div className="relative aspect-[16/10] bg-zinc-950 overflow-hidden">
+                    {coverImage ? <img src={coverImage} alt={album.name} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" /> : <Sparkles className="absolute inset-0 m-auto h-12 w-12 text-cyan-400 opacity-60" />}
+                    <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/90 via-zinc-950/30 to-transparent" />
+                    <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3">
+                      <div className="flex items-center gap-2">
+                        <div className="p-2 rounded-lg bg-cyan-500/20 border border-cyan-400/30 backdrop-blur-md"><Folder className="h-5 w-5 text-cyan-300" /></div>
+                        <div><h3 className="text-base font-bold text-white drop-shadow-lg">{album.name}</h3><span className="text-[11px] font-mono text-cyan-200/80">{albumPhotos.length} photos</span></div>
+                      </div>
+                      <ChevronRight className="h-5 w-5 shrink-0 text-white" />
                     </div>
                   </div>
-                  <div className="p-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20">
-                    <ChevronRight className="h-4 w-4 text-white" />
-                  </div>
-                </div>
-              </div>
-            </motion.div>
+                </motion.button>
+              );
+            })}
           </div>
         )}
 
-        {/* Inner Album View (Opened) */}
-        {albumOpen && (
+        {openAlbum && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -124,7 +102,7 @@ export default function Gallery({ isDarkMode }: GalleryProps) {
             <div className="flex items-center gap-3">
               <button
                 type="button"
-                onClick={() => setAlbumOpen(false)}
+                onClick={() => setOpenAlbum(null)}
                 className={`p-2 rounded-xl border transition-colors cursor-pointer ${
                   isDarkMode
                     ? 'bg-zinc-900/80 border-zinc-800 text-zinc-400 hover:text-white hover:border-zinc-600'
@@ -136,7 +114,7 @@ export default function Gallery({ isDarkMode }: GalleryProps) {
               </button>
               <div>
                 <h3 className={`text-lg font-bold ${isDarkMode ? 'text-white' : 'text-zinc-900'}`}>
-                  IDE Bootcamp 2026
+                  {openAlbum}
                 </h3>
                 <span className={`text-xs font-mono ${isDarkMode ? 'text-zinc-500' : 'text-zinc-500'}`}>
                   {albumItems.length} photos
@@ -300,4 +278,3 @@ export default function Gallery({ isDarkMode }: GalleryProps) {
     </section>
   );
 }
-

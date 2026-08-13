@@ -313,7 +313,7 @@ const RESUME_PATH = "/resume/Monoj_Dandapat_Resume.pdf";
                       <span className="text-zinc-500 font-normal">01/2026 - 02/2026</span>
                     </div>
                     <div className="flex justify-between font-bold text-[10px] text-[#0a66c2] mt-0.5">
-                      <span>CDAC INDIA</span>
+                      <span>CDACnot INDIA</span>
                       <span className="text-zinc-500 font-normal">📍 Durgapur</span>
                     </div>
                     <p className="text-[9.5px] text-zinc-650 mt-1 text-justify leading-relaxed">

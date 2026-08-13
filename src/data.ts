@@ -392,5 +392,13 @@ export const galleryData: GalleryItem[] = [
     caption: "Certificate distribution ceremony marking the successful completion of IDE Bootcamp 2026.",
     category: "IDE Bootcamp 2026",
     dateAdded: "2026-07-26"
-  }
+  },
+  ...Array.from({ length: 9 }, (_, index) => ({
+    id: `gal-ju-${index}`,
+    title: `IC Center, Jadavpur University - Photo ${index + 1}`,
+    imageUrl: `/images/ju${index}.jpeg`,
+    caption: "IC fabrication and microelectronics training at Jadavpur University.",
+    category: "IC Center, Jadavpur University",
+    dateAdded: "2026-08-04"
+  }))
 ];
