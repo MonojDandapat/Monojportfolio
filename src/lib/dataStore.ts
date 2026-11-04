@@ -3,7 +3,7 @@ import { personalInfo as defaultInfo, skillsData as defaultSkills, projectsData 
 
 const monojEngineerPhoto = "/images/IMG_2116.JPG";
 const collegeEceLabPhoto = "/images/college-ece-lab.svg";
-const smartMiningMaskPhoto = "/images/mask.jpeg";
+const smartMiningMaskPhoto = "/images/mask1.jpeg";
 const fpgaVivadoBoardPhoto = "/images/fpga.jpeg";
 const socialActivitiesPhoto = "/images/social-activities.svg";
 const collegeCampusPhoto = "/images/college-campus.svg";

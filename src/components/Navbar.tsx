@@ -44,7 +44,7 @@ export default function Navbar({ isDarkMode, toggleTheme }: NavbarProps) {
         ? 'py-3 sm:py-4' 
         : 'py-5 sm:py-6'
     }`}>
-      <div className="w-[92%] max-w-6xl mx-auto">
+      <div className="w-[92%] max-w-[1200px] mx-auto">
         <nav className={`w-full px-5 py-3 rounded-2xl transition-all duration-500 flex items-center justify-between ${
           scrolled
             ? isDarkMode

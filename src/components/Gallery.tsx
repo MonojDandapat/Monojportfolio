@@ -41,7 +41,7 @@ export default function Gallery({ isDarkMode }: GalleryProps) {
       {/* Background Glow Effect */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-cyan-500/10 rounded-full blur-[140px] pointer-events-none" />
 
-      <div className="w-[92%] max-w-6xl mx-auto relative z-10">
+      <div className="w-[92%] max-w-[1200px] mx-auto relative z-10">
         {/* Section Header */}
         <div className="mb-10">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-mono font-medium bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 mb-3">

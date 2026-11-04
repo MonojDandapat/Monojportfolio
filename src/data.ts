@@ -5,8 +5,7 @@ const aqiMeterImg = "/images/aqi-meter.jpeg";
 const vivadoFpgaImg = "/images/fpga.jpeg";
 const forestFireImg = "/images/forest.jpeg";
 const smartRepairImg = "/images/myprotfolio.jpeg";
-const miningMaskImg = "/images/mask.jpeg";
-const vlsiPng = "/images/vlsi.png";
+const miningMaskImg = "/images/mask1.jpeg";
 
 export const personalInfo = {
   name: "Monoj Dandapat",
@@ -41,15 +40,6 @@ export const personalInfo = {
 };
 
 export const skillsData: SkillCategory[] = [
-  {
-    title: "Hardware Description Languages",
-    skills: [
-      { name: "SystemVerilog", level: 85, icon: "Cpu" },
-      { name: "Verilog RTL", level: 90, icon: "Binary" },
-      { name: "VHDL", level: 75, icon: "Layers" },
-      
-    ]
-  },
   {
     title: "Programming Languages",
     skills: [
@@ -169,22 +159,6 @@ When gas concentrations or dust levels exceed predefined safety thresholds, the 
       "Real-time methane, carbon monoxide, and dust monitoring. •.",
       "Immediate LED and buzzer alerts for hazardous conditions.",
       "Portable battery-powered design for wearable applications. •."
-    ]
-  },
-  {
-    id: "vlsi-partitioning-tool",
-    title: "VLSI Design & EDA Simulation Suite",
-    category: "VLSI",
-    description: "An advanced analysis suite using LTspice & Python to simulate BJT characteristics, logic gate netlists, and circuit optimizations.",
-    detailedDescription: "This specialized VLSI and Electronic Design Automation (EDA) simulation suite features multi-stage circuit modeling. It includes LTspice Common-Base (CB) configurations plotting collector current characteristic curves (Ic vs V_C) for parameter extraction, paired with automated Python analysis and partitioning helpers to optimize transistor-level and physical layout designs.",
-    image: vlsiPng,
-    tags: ["LTspice", "BJT Simulation", "Python", "EDA Automation", "Circuit Analysis"],
-    githubUrl: "https://github.com/MonojDandapat/vlsi-simulation-suite",
-    demoUrl: "",
-    highlights: [
-      "Simulated BJT Common-Base characteristics across five distinct base current sweeps.",
-      "Extracted semiconductor performance parameters with high precision using automated Python parsing.",
-      "Integrated with netlist partitioning scripts to optimize physical cell layout and minimize wire delay."
     ]
   }
 ];

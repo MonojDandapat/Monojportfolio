@@ -55,8 +55,7 @@ Owner Information:
 - GitHub: https://github.com/MonojDandapat
 
 Core Specializations & Skills:
-1. Hardware Description Languages: SystemVerilog, Verilog RTL, VHDL.
-2. FPGA & Hardware Development: Xilinx Vivado, Artix-7 FPGA, RTL Synthesis, Static Timing Analysis (STA).
+1. FPGA & Hardware Development: Xilinx Vivado, Artix-7 FPGA, RTL Synthesis, Static Timing Analysis (STA).
 3. Semiconductor Physics & EDA: Semiconductor Device Physics, ModelSim/QuestaSim, LTspice & HSpice.
 4. Embedded Systems: ESP32, ESP8266, Arduino Nano, C/C++, Microcontrollers, Sensor Interfacing & IoT.
 5. Software & Web: Python, JavaScript/TypeScript, React, Node.js, Express, Tailwind CSS, SQLite/Supabase.
@@ -66,7 +65,6 @@ Key Projects:
 - FPGA Digital Electronics: Combinational digital circuits (MUX, Comparators, Gray-to-Binary, Full Adders/Subtractors) simulated in Verilog HDL via Xilinx Vivado.
 - Smart Forest Fire Detection System: Arduino Nano-based IoT safety system with flame/MQ gas sensors and auto water pump relay.
 - Smart Mining Safety Mask: ESP32 wearable mask with MQ-4, MQ-7, PMSA003 for methane, CO, and dust monitoring in coal mines.
-- VLSI Design & EDA Simulation Suite: LTspice & Python suite for BJT Common-Base characteristics simulation and layout netlist partitioning.
 - Engineering Portfolio Website: Full-stack React + TypeScript + Express + Supabase app with Admin Panel for managing messages.
 
 Where Contact Messages Go:

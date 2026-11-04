@@ -92,7 +92,7 @@ export default function Contact({ isDarkMode }: ContactProps) {
 
   return (
     <section id="contact" className="py-24 relative overflow-hidden">
-      <div className="w-[92%] max-w-6xl mx-auto">
+      <div className="w-[92%] max-w-[1200px] mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
           <motion.p 

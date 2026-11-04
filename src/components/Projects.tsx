@@ -47,7 +47,7 @@ export default function Projects({ isDarkMode, searchQuery: parentSearchQuery }:
 
   return (
     <section id="projects" className="py-24 relative overflow-hidden">
-      <div className="w-[92%] max-w-6xl mx-auto">
+      <div className="w-[92%] max-w-[1200px] mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
           <motion.p 

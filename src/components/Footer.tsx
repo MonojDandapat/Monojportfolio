@@ -27,7 +27,7 @@ export default function Footer({ isDarkMode }: FooterProps) {
         ? 'bg-[#09090b] border-zinc-900/55 text-zinc-400' 
         : 'bg-zinc-50 border-zinc-200 text-zinc-500'
     }`}>
-      <div className="w-[92%] max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div className="w-[92%] max-w-[1200px] mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
         {/* Left Side: Logo & Info */}
         <div className="flex items-center gap-2 group">
           <div className={`p-1.5 rounded-lg ${

@@ -206,7 +206,7 @@ export default function Hero({ isDarkMode }: HeroProps) {
 
   return (
     <section id="home" className="pt-28 pb-16 relative overflow-hidden wafer-grid dark:wafer-grid-dark">
-      <div className="w-[92%] max-w-6xl mx-auto">
+      <div className="w-[92%] max-w-[1200px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           
           {/* Left Column: Personal info & Quick links */}
@@ -214,7 +214,7 @@ export default function Hero({ isDarkMode }: HeroProps) {
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
-            className="lg:col-span-6 space-y-6"
+            className="lg:col-span-12 space-y-6"
           >
             {/* Status Indicator Badge */}
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-xs font-mono font-bold text-blue-500">
@@ -405,19 +405,19 @@ export default function Hero({ isDarkMode }: HeroProps) {
                     transition={{ duration: 0.2 }}
                     className="grid grid-cols-1 sm:grid-cols-3 gap-3"
                   >
-                    <div className="p-3 rounded-xl bg-zinc-900/40 dark:bg-zinc-900/60 border border-zinc-800/60 space-y-1">
+                    <div className="p-3 rounded-xl bg-white dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/60 space-y-1">
                       <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider block font-bold">Hardware Description</span>
                       <span className="text-sm font-bold text-blue-400 block">Verilog</span>
                       <p className="text-[11px] text-zinc-400 leading-tight">Digital Logic Design & Synthesizable RTL</p>
                     </div>
 
-                    <div className="p-3 rounded-xl bg-zinc-900/40 dark:bg-zinc-900/60 border border-zinc-800/60 space-y-1">
+                    <div className="p-3 rounded-xl bg-white dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/60 space-y-1">
                       <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider block font-bold">Timing & Optimization</span>
                       <span className="text-sm font-bold text-cyan-400 block">STA (Static Timing)</span>
                       <p className="text-[11px] text-zinc-400 leading-tight">Setup/Hold Margin Verification</p>
                     </div>
 
-                    <div className="p-3 rounded-xl bg-zinc-900/40 dark:bg-zinc-900/60 border border-zinc-800/60 space-y-1">
+                    <div className="p-3 rounded-xl bg-white dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/60 space-y-1">
                       <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider block font-bold">EDA Toolchains</span>
                       <span className="text-sm font-bold text-emerald-400 block">Vivado / ModelSim</span>
                       <p className="text-[11px] text-zinc-400 leading-tight">Simulation & FPGA Synthesis</p>
@@ -434,19 +434,19 @@ export default function Hero({ isDarkMode }: HeroProps) {
                     transition={{ duration: 0.2 }}
                     className="grid grid-cols-1 sm:grid-cols-3 gap-3"
                   >
-                    <div className="p-3 rounded-xl bg-zinc-900/40 dark:bg-zinc-900/60 border border-zinc-800/60 space-y-1">
+                    <div className="p-3 rounded-xl bg-white dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/60 space-y-1">
                       <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider block font-bold">Languages</span>
                       <span className="text-sm font-bold text-indigo-400 block">Embedded C / C++</span>
                       <p className="text-[11px] text-zinc-400 leading-tight">Low-level MCU Programming</p>
                     </div>
 
-                    <div className="p-3 rounded-xl bg-zinc-900/40 dark:bg-zinc-900/60 border border-zinc-800/60 space-y-1">
+                    <div className="p-3 rounded-xl bg-white dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/60 space-y-1">
                       <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider block font-bold">Microcontrollers</span>
                       <span className="text-sm font-bold text-purple-400 block">ESP32 / Arduino / Nano</span>
                       <p className="text-[11px] text-zinc-400 leading-tight">Hardware Interfacing & Control</p>
                     </div>
 
-                    <div className="p-3 rounded-xl bg-zinc-900/40 dark:bg-zinc-900/60 border border-zinc-800/60 space-y-1">
+                    <div className="p-3 rounded-xl bg-white dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/60 space-y-1">
                       <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider block font-bold">Protocols</span>
                       <span className="text-sm font-bold text-teal-400 block">I2C / SPI / UART</span>
                       <p className="text-[11px] text-zinc-400 leading-tight">Serial Bus Communications</p>
@@ -463,19 +463,19 @@ export default function Hero({ isDarkMode }: HeroProps) {
                     transition={{ duration: 0.2 }}
                     className="grid grid-cols-1 sm:grid-cols-3 gap-3"
                   >
-                    <div className="p-3 rounded-xl bg-zinc-900/40 dark:bg-zinc-900/60 border border-zinc-800/60 space-y-1">
+                    <div className="p-3 rounded-xl bg-white dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/60 space-y-1">
                       <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider block font-bold">Software Development</span>
                       <span className="text-sm font-bold text-teal-400 block">C / C++ / Python</span>
                       <p className="text-[11px] text-zinc-400 leading-tight">System & Scripting Logic</p>
                     </div>
 
-                    <div className="p-3 rounded-xl bg-zinc-900/40 dark:bg-zinc-900/60 border border-zinc-800/60 space-y-1">
+                    <div className="p-3 rounded-xl bg-white dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/60 space-y-1">
                       <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider block font-bold">RF & Electromagnetics</span>
                       <span className="text-sm font-bold text-amber-400 block">Antenna Design</span>
                       <p className="text-[11px] text-zinc-400 leading-tight">Wireless & RF Hardware</p>
                     </div>
 
-                    <div className="p-3 rounded-xl bg-zinc-900/40 dark:bg-zinc-900/60 border border-zinc-800/60 space-y-1">
+                    <div className="p-3 rounded-xl bg-white dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/60 space-y-1">
                       <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider block font-bold">Hardware Analysis</span>
                       <span className="text-sm font-bold text-emerald-400 block">Circuit Simulation</span>
                       <p className="text-[11px] text-zinc-400 leading-tight">SPICE Modeling & Analysis</p>
@@ -550,311 +550,6 @@ export default function Hero({ isDarkMode }: HeroProps) {
               </div>
             </div>
           </motion.div>
-
-          {/* Right Column: Dynamic Interactive Lab Sandbox Dashboard */}
-          <motion.div 
-            initial={{ opacity: 0, x: 30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="lg:col-span-6"
-          >
-            <div className={`rounded-3xl border overflow-hidden shadow-xl transition-all ${
-              isDarkMode 
-                ? 'bg-zinc-950/80 border-zinc-850 shadow-black/50' 
-                : 'bg-white border-zinc-200 shadow-zinc-200/50'
-            }`}>
-              {/* Lab Panel Header bar */}
-              <div className={`px-5 py-3.5 border-b flex items-center justify-between flex-wrap gap-2 ${
-                isDarkMode ? 'border-zinc-900 bg-zinc-900/10' : 'border-zinc-150 bg-zinc-50/50'
-              }`}>
-                <div className="flex items-center gap-2">
-                  <div className={`p-1 rounded-md ${isDarkMode ? 'bg-blue-950 text-blue-400' : 'bg-blue-50 text-blue-600'}`}>
-                    <Cpu className="w-3.5 h-3.5" />
-                  </div>
-                  <span className="font-mono text-[10px] font-extrabold uppercase tracking-widest">
-                    Interactive Engineering Labs
-                  </span>
-                </div>
-
-                {/* Sub Tab selection */}
-                <div className={`flex rounded-lg p-0.5 border text-[10px] font-mono font-bold uppercase tracking-wider ${
-                  isDarkMode ? 'bg-zinc-950 border-zinc-850' : 'bg-zinc-100 border-zinc-200'
-                }`}>
-                  <button
-                    onClick={() => setActiveLabTab('oscilloscope')}
-                    className={`px-3 py-1 rounded-md transition-all duration-200 ${
-                      activeLabTab === 'oscilloscope'
-                        ? isDarkMode ? 'bg-zinc-900 text-blue-400 shadow-inner' : 'bg-white text-blue-700 shadow-sm'
-                        : 'text-zinc-500 hover:text-zinc-400'
-                    }`}
-                  >
-                    Oscilloscope
-                  </button>
-                  <button
-                    onClick={() => setActiveLabTab('logic-gate')}
-                    className={`px-3 py-1 rounded-md transition-all duration-200 ${
-                      activeLabTab === 'logic-gate'
-                        ? isDarkMode ? 'bg-zinc-900 text-blue-400 shadow-inner' : 'bg-white text-blue-700 shadow-sm'
-                        : 'text-zinc-500 hover:text-zinc-400'
-                    }`}
-                  >
-                    Logic Gate
-                  </button>
-                </div>
-              </div>
-
-              {/* Lab Content Area */}
-              <div className="p-5 min-h-[340px] flex flex-col justify-between">
-                
-                {/* LAB 1: Virtual Oscilloscope */}
-                {activeLabTab === 'oscilloscope' && (
-                  <div className="space-y-4">
-                    {/* Screen wrapper */}
-                    <div className={`relative aspect-video rounded-2xl overflow-hidden border ${
-                      isDarkMode 
-                        ? 'bg-zinc-950 border-zinc-900 shadow-inner' 
-                        : 'bg-zinc-50 border-zinc-200 shadow-inner'
-                    }`}>
-                      <canvas ref={canvasRef} className="w-full h-full block" />
-                      
-                      {/* Phosphor HUD reading labels overlay */}
-                      <div className="absolute top-3 left-3 flex flex-col font-mono text-[9px] text-[#22d3ee]/90 bg-black/40 backdrop-blur-md border border-white/5 p-1.5 rounded-md leading-tight pointer-events-none select-none">
-                        <span className="font-extrabold uppercase text-xs mb-0.5 text-white">CH-1 SELECT</span>
-                        <span>FREQ: {frequency}Hz</span>
-                        <span>AMP: {amplitude}Vpp</span>
-                        <span>WAVE: {waveType.toUpperCase()}</span>
-                      </div>
-
-                      <div className="absolute bottom-3 right-3 flex items-center gap-1.5 font-mono text-[8px] text-[#22d3ee]/80 bg-black/30 backdrop-blur-md p-1 rounded-sm pointer-events-none select-none">
-                        <Activity className="w-2.5 h-2.5 animate-pulse" />
-                        SWEEP: AC_COUPLING
-                      </div>
-                    </div>
-
-                    {/* Oscilloscope Hardware Interface controllers */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      {/* Left Control: Waveform Select */}
-                      <div className="space-y-2">
-                        <label className="text-[10px] font-mono font-bold uppercase text-zinc-500 tracking-wider">
-                          Signal Type
-                        </label>
-                        <div className={`grid grid-cols-3 gap-1 rounded-xl p-1 border ${
-                          isDarkMode ? 'bg-zinc-950 border-zinc-900' : 'bg-zinc-100 border-zinc-200'
-                        }`}>
-                          {(['sine', 'square', 'triangle'] as WaveformType[]).map((t) => (
-                            <button
-                              key={t}
-                              onClick={() => setWaveType(t)}
-                              className={`py-1.5 rounded-lg text-[9px] font-mono font-bold uppercase transition-all ${
-                                waveType === t
-                                  ? isDarkMode 
-                                    ? 'bg-zinc-900 text-blue-400 border border-zinc-850 shadow-inner' 
-                                    : 'bg-white text-blue-700 border border-zinc-200/50 shadow-xs'
-                                  : 'text-zinc-500 hover:text-zinc-400'
-                              }`}
-                            >
-                              {t}
-                            </button>
-                          ))}
-                        </div>
-                      </div>
-
-                      {/* Right Controls: Freq & Amp Sliders */}
-                      <div className="space-y-2.5">
-                        {/* Freq Slider */}
-                        <div className="flex items-center justify-between text-[10px] font-mono font-bold text-zinc-500 uppercase">
-                          <span>Frequency ({frequency}Hz)</span>
-                        </div>
-                        <input
-                          type="range"
-                          min="10"
-                          max="200"
-                          value={frequency}
-                          onChange={(e) => setFrequency(Number(e.target.value))}
-                          className="w-full h-1 bg-zinc-800 dark:bg-zinc-900 rounded-full appearance-none cursor-pointer accent-blue-500"
-                        />
-
-                        {/* Amp Slider */}
-                        <div className="flex items-center justify-between text-[10px] font-mono font-bold text-zinc-500 uppercase">
-                          <span>Amplitude ({amplitude}V)</span>
-                        </div>
-                        <input
-                          type="range"
-                          min="1"
-                          max="5"
-                          step="0.5"
-                          value={amplitude}
-                          onChange={(e) => setAmplitude(Number(e.target.value))}
-                          className="w-full h-1 bg-zinc-800 dark:bg-zinc-900 rounded-full appearance-none cursor-pointer accent-indigo-500"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                )}
-
-                {/* LAB 2: Logic Gate Simulator */}
-                {activeLabTab === 'logic-gate' && (
-                  <div className="space-y-4 flex-1 flex flex-col justify-between">
-                    
-                    {/* Visual Gate Simulator Screen */}
-                    <div className={`p-4 rounded-2xl border flex flex-col items-center justify-center min-h-[180px] relative overflow-hidden ${
-                      isDarkMode 
-                        ? 'bg-zinc-950/60 border-zinc-900' 
-                        : 'bg-zinc-50/50 border-zinc-200'
-                    }`}>
-                      
-                      {/* Background Silicon Grid pattern */}
-                      <div className="absolute inset-0 opacity-5 bg-grid pointer-events-none" />
-
-                      {/* Interactive Logical Wiring Diagram */}
-                      <div className="flex items-center gap-6 relative z-10 w-full justify-center max-w-sm">
-                        {/* Inputs Block */}
-                        <div className="flex flex-col gap-6">
-                          {/* Input A Switch */}
-                          <div className="flex items-center gap-2">
-                            <button
-                              onClick={() => setInputA(!inputA)}
-                              className={`w-9 h-6 rounded-full flex items-center p-0.5 transition-colors duration-300 ${
-                                inputA ? 'bg-emerald-500' : 'bg-zinc-800'
-                              }`}
-                            >
-                              <div className={`w-5 h-5 rounded-full bg-white transition-transform duration-300 ${
-                                inputA ? 'translate-x-3' : 'translate-x-0'
-                              }`} />
-                            </button>
-                            <span className="font-mono text-xs font-bold uppercase text-zinc-500">
-                              A: <strong className={inputA ? 'text-emerald-500' : 'text-zinc-600'}>{inputA ? '1' : '0'}</strong>
-                            </span>
-                          </div>
-
-                          {/* Input B Switch */}
-                          <div className="flex items-center gap-2">
-                            <button
-                              onClick={() => setInputB(!inputB)}
-                              className={`w-9 h-6 rounded-full flex items-center p-0.5 transition-colors duration-300 ${
-                                inputB ? 'bg-emerald-500' : 'bg-zinc-800'
-                              }`}
-                            >
-                              <div className={`w-5 h-5 rounded-full bg-white transition-transform duration-300 ${
-                                inputB ? 'translate-x-3' : 'translate-x-0'
-                              }`} />
-                            </button>
-                            <span className="font-mono text-xs font-bold uppercase text-zinc-500">
-                              B: <strong className={inputB ? 'text-emerald-500' : 'text-zinc-600'}>{inputB ? '1' : '0'}</strong>
-                            </span>
-                          </div>
-                        </div>
-
-                        {/* Connection Wires to Gate */}
-                        <div className="flex flex-col gap-8 w-12 shrink-0">
-                          <svg className="w-full h-12" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path 
-                              d="M 0 10 L 50 10 M 0 40 L 50 40" 
-                              stroke={isDarkMode ? '#27272a' : '#e4e4e7'} 
-                              strokeWidth="3" 
-                            />
-                            <path 
-                              d="M 0 10 L 50 10" 
-                              stroke={inputA ? '#10b981' : '#4b5563'} 
-                              strokeWidth="2" 
-                              className="transition-colors duration-300"
-                            />
-                            <path 
-                              d="M 0 40 L 50 40" 
-                              stroke={inputB ? '#10b981' : '#4b5563'} 
-                              strokeWidth="2" 
-                              className="transition-colors duration-300"
-                            />
-                          </svg>
-                        </div>
-
-                        {/* Interactive Vector Gate Visualizer */}
-                        <div className={`px-4 py-3 rounded-2xl border bg-zinc-950 border-zinc-850 flex items-center justify-center w-24 h-24 shadow-md ${
-                          gateOutput ? 'shadow-emerald-500/10 border-emerald-500/20' : ''
-                        }`}>
-                          <div className="flex flex-col items-center gap-1.5">
-                            <span className="font-mono font-black text-white text-base tracking-widest">
-                              {selectedGate.toUpperCase()}
-                            </span>
-                            <div className="w-1.5 h-1.5 rounded-full bg-blue-500 animate-ping" />
-                          </div>
-                        </div>
-
-                        {/* Output Connection Wire */}
-                        <div className="flex items-center w-12 shrink-0">
-                          <svg className="w-full h-12" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path 
-                              d="M 0 25 L 50 25" 
-                              stroke={isDarkMode ? '#27272a' : '#e4e4e7'} 
-                              strokeWidth="3" 
-                            />
-                            <path 
-                              d="M 0 25 L 50 25" 
-                              stroke={gateOutput ? '#10b981' : '#4b5563'} 
-                              strokeWidth="2" 
-                              className="transition-colors duration-300"
-                            />
-                          </svg>
-                        </div>
-
-                        {/* Output Display LED */}
-                        <div className="flex flex-col items-center gap-1">
-                          <div className={`w-8 h-8 rounded-full border-2 flex items-center justify-center transition-all duration-300 ${
-                            gateOutput 
-                              ? 'bg-emerald-500/15 border-emerald-500 text-emerald-400 shadow-md shadow-emerald-500/25 animate-pulse' 
-                              : 'bg-zinc-900 border-zinc-800 text-zinc-600'
-                          }`}>
-                            <span className="font-mono text-xs font-bold leading-none">
-                              Y
-                            </span>
-                          </div>
-                          <span className="font-mono text-[9px] font-bold text-zinc-500">Y={gateOutput ? '1' : '0'}</span>
-                        </div>
-
-                      </div>
-                    </div>
-
-                    {/* Gate Hardware select pills */}
-                    <div className="space-y-2">
-                      <label className="text-[10px] font-mono font-bold uppercase text-zinc-500 tracking-wider">
-                        Gate Function (RTL)
-                      </label>
-                      <div className={`grid grid-cols-4 gap-1.5 rounded-xl p-1 border ${
-                        isDarkMode ? 'bg-zinc-950 border-zinc-900' : 'bg-zinc-100 border-zinc-200'
-                      }`}>
-                        {(['and', 'or', 'xor', 'nand'] as GateType[]).map((g) => (
-                          <button
-                            key={g}
-                            onClick={() => setSelectedGate(g)}
-                            className={`py-1.5 rounded-lg text-[9px] font-mono font-bold uppercase transition-all ${
-                              selectedGate === g
-                                ? isDarkMode 
-                                  ? 'bg-zinc-900 text-blue-400 border border-zinc-850 shadow-inner' 
-                                  : 'bg-white text-blue-700 border border-zinc-200/50 shadow-xs'
-                                : 'text-zinc-500 hover:text-zinc-400'
-                            }`}
-                          >
-                            {g}
-                          </button>
-                        ))}
-                      </div>
-                    </div>
-
-                    {/* Verilog RTL Snippet output */}
-                    <div className={`p-2 rounded-xl border text-[10px] font-mono flex items-center justify-between ${
-                      isDarkMode ? 'bg-zinc-950 border-zinc-900 text-zinc-300' : 'bg-zinc-100 border-zinc-200 text-zinc-700'
-                    }`}>
-                      <span className="text-zinc-500 select-none">// RTL Verilog Synth Output</span>
-                      <strong className="text-emerald-500">{getGateVerilog()}</strong>
-                    </div>
-
-                  </div>
-                )}
-
-              </div>
-            </div>
-          </motion.div>
-
         </div>
       </div>
     </section>

@@ -51,7 +51,7 @@ export default function Skills({ isDarkMode, searchQuery: parentSearchQuery }: S
 
   return (
     <section id="skills" className="py-24 relative overflow-hidden wafer-grid dark:wafer-grid-dark">
-      <div className="w-[92%] max-w-6xl mx-auto">
+      <div className="w-[92%] max-w-[1200px] mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
           <motion.p 

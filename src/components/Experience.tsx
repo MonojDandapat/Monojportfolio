@@ -37,7 +37,7 @@ export default function Experience({ isDarkMode, searchQuery }: ExperienceProps)
 
   return (
     <section id="experience" className="py-24 relative overflow-hidden">
-      <div className="w-[92%] max-w-6xl mx-auto">
+      <div className="w-[92%] max-w-[1200px] mx-auto">
         {/* Section Header */}
         <div className="text-center mb-20">
           <motion.p 

@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
-import { Cpu, Binary, Layers, Microchip, Brain, Code, CheckCircle, Target, Atom } from 'lucide-react';
+import { Binary, Layers, Microchip, Brain, Code, CheckCircle, Target, Atom } from 'lucide-react';
 import { getPortfolioData, subscribeToDataStore } from '../lib/dataStore';
 
 interface AboutProps {
@@ -24,13 +24,6 @@ export default function About({ isDarkMode, searchQuery }: AboutProps) {
       icon: Atom,
       color: "text-cyan-500 bg-cyan-500/10",
       borderColor: "hover:border-cyan-500/30"
-    },
-    {
-      title: "FPGA Development",
-      desc: "Register Transfer Level (RTL) coding in Verilog/SystemVerilog",
-      icon: Cpu,
-      color: "text-teal-500 bg-teal-500/10",
-      borderColor: "hover:border-teal-500/30"
     },
     {
       title: "Digital Electronics",
@@ -70,7 +63,7 @@ export default function About({ isDarkMode, searchQuery }: AboutProps) {
 
   return (
     <section id="about" className="py-24 relative overflow-hidden">
-      <div className="w-[92%] max-w-6xl mx-auto">
+      <div className="w-[92%] max-w-[1200px] mx-auto">
         {/* Section Header */}
         <div className="text-center mb-16">
           <motion.p 
